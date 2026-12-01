@@ -173,5 +173,12 @@
   "prediction_sha256": "0d01e9d1992334735e3c8508d9af6687cce3a3c5473f50d6af344d24d7f3bc27",
   "published_at": "2026-12-01T02:20:13.890282+08:00",
   "data_class": "prospective"
+ },
+ {
+  "date": "2026-12-01",
+  "data_cutoff_date": "2026-12-01",
+  "prediction_sha256": "b2d1d181237b7cbf18269970542d88c711c33789adfdf4f9f653a678725d4427",
+  "published_at": "2026-12-02T00:28:22.804458+08:00",
+  "data_class": "prospective"
  }
 ]
