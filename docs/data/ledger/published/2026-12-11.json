@@ -1,0 +1,1932 @@
+{
+ "data_class": "prospective",
+ "data_cutoff_date": "2026-12-11",
+ "prediction_sha256": "717f426e62e883548d94cda4823e2377bd92c1d90cd699d3c5b3de319d4ca4f2",
+ "source_commit_sha": "cd056331793cb9453cc6373cf90a4e5cc5f6202c",
+ "workflow_run_id": "48763579108",
+ "model_version": "logreg-sigmoid-v3",
+ "config_version": "2026-11-05.1",
+ "generated_at": "2026-12-11T18:35:08.709640+08:00",
+ "published_at": "2026-12-11T18:35:10.244291+08:00",
+ "model_output_degenerate": true,
+ "model_output_cause": "calibration_direction_reversal",
+ "predictions": [
+  {
+   "symbol": "1101",
+   "name": "台泥",
+   "close": 23.5,
+   "close_raw": 23.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.508,
+   "p_up_20": 0.53,
+   "p_exc_10": 0.457,
+   "p_exc_20": 0.464,
+   "interval_10": {
+    "lo": 21.58,
+    "hi": 25.42
+   },
+   "interval_20": {
+    "lo": 20.78,
+    "hi": 26.22
+   },
+   "downside_risk_10": -0.105,
+   "downside_risk_20": -0.148,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.516,
+   "oos_n": 841,
+   "max_drawdown": -0.171,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "1216",
+   "name": "統一",
+   "close": 78.4,
+   "close_raw": 78.4,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.505,
+   "p_up_20": 0.533,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.461,
+   "interval_10": {
+    "lo": 73.84,
+    "hi": 82.96
+   },
+   "interval_20": {
+    "lo": 71.95,
+    "hi": 84.85
+   },
+   "downside_risk_10": -0.075,
+   "downside_risk_20": -0.106,
+   "trend": "未提供",
+   "bull_signals": [
+    "20日均線向上穿越60日均線（中期趨勢向上）",
+    "股價站上20日均線",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.492,
+   "oos_n": 842,
+   "max_drawdown": -0.147,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "1301",
+   "name": "台塑",
+   "close": 56.0,
+   "close_raw": 56.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.5,
+   "p_up_20": 0.52,
+   "p_exc_10": 0.461,
+   "p_exc_20": 0.475,
+   "interval_10": {
+    "lo": 46.51,
+    "hi": 65.49
+   },
+   "interval_20": {
+    "lo": 42.58,
+    "hi": 69.42
+   },
+   "downside_risk_10": -0.218,
+   "downside_risk_20": -0.308,
+   "trend": "未提供",
+   "bull_signals": [
+    "月營收年增率為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.414,
+   "oos_n": 842,
+   "max_drawdown": -0.37,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "1303",
+   "name": "南亞",
+   "close": 222.5,
+   "close_raw": 222.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.491,
+   "p_up_20": 0.513,
+   "p_exc_10": 0.464,
+   "p_exc_20": 0.483,
+   "interval_10": {
+    "lo": 166.12,
+    "hi": 278.88
+   },
+   "interval_20": {
+    "lo": 142.77,
+    "hi": 302.23
+   },
+   "downside_risk_10": -0.326,
+   "downside_risk_20": -0.461,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.45,
+   "oos_n": 842,
+   "max_drawdown": -0.41,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "1326",
+   "name": "台化",
+   "close": 57.5,
+   "close_raw": 57.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.5,
+   "p_up_20": 0.527,
+   "p_exc_10": 0.463,
+   "p_exc_20": 0.478,
+   "interval_10": {
+    "lo": 46.93,
+    "hi": 68.07
+   },
+   "interval_20": {
+    "lo": 42.55,
+    "hi": 72.45
+   },
+   "downside_risk_10": -0.236,
+   "downside_risk_20": -0.334,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.41,
+   "oos_n": 842,
+   "max_drawdown": -0.33,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "1402",
+   "name": "遠東新",
+   "close": 25.2,
+   "close_raw": 25.2,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.509,
+   "p_up_20": 0.538,
+   "p_exc_10": 0.457,
+   "p_exc_20": 0.461,
+   "interval_10": {
+    "lo": 23.59,
+    "hi": 26.81
+   },
+   "interval_20": {
+    "lo": 22.93,
+    "hi": 27.47
+   },
+   "downside_risk_10": -0.082,
+   "downside_risk_20": -0.116,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.492,
+   "oos_n": 842,
+   "max_drawdown": -0.198,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2002",
+   "name": "中鋼",
+   "close": 17.1,
+   "close_raw": 17.1,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.508,
+   "p_up_20": 0.537,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.468,
+   "interval_10": {
+    "lo": 15.97,
+    "hi": 18.23
+   },
+   "interval_20": {
+    "lo": 15.5,
+    "hi": 18.7
+   },
+   "downside_risk_10": -0.085,
+   "downside_risk_20": -0.121,
+   "trend": "未提供",
+   "bull_signals": [
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "近期波動度明顯放大"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.473,
+   "oos_n": 842,
+   "max_drawdown": -0.201,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2105",
+   "name": "正新",
+   "close": 28.85,
+   "close_raw": 28.85,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.502,
+   "p_up_20": 0.529,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.464,
+   "interval_10": {
+    "lo": 27.09,
+    "hi": 30.61
+   },
+   "interval_20": {
+    "lo": 26.36,
+    "hi": 31.34
+   },
+   "downside_risk_10": -0.079,
+   "downside_risk_20": -0.111,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.534,
+   "oos_n": 842,
+   "max_drawdown": -0.19,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2207",
+   "name": "和泰車",
+   "close": 540.0,
+   "close_raw": 540.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.506,
+   "p_up_20": 0.538,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.462,
+   "interval_10": {
+    "lo": 490.62,
+    "hi": 589.38
+   },
+   "interval_20": {
+    "lo": 470.17,
+    "hi": 609.83
+   },
+   "downside_risk_10": -0.118,
+   "downside_risk_20": -0.166,
+   "trend": "未提供",
+   "bull_signals": [
+    "股價站上20日均線",
+    "外資近20日買超",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.471,
+   "oos_n": 841,
+   "max_drawdown": -0.252,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2301",
+   "name": "光寶科",
+   "close": 196.5,
+   "close_raw": 196.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.493,
+   "p_up_20": 0.518,
+   "p_exc_10": 0.463,
+   "p_exc_20": 0.48,
+   "interval_10": {
+    "lo": 161.14,
+    "hi": 231.86
+   },
+   "interval_20": {
+    "lo": 146.49,
+    "hi": 246.51
+   },
+   "downside_risk_10": -0.231,
+   "downside_risk_20": -0.327,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.469,
+   "oos_n": 842,
+   "max_drawdown": -0.447,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2303",
+   "name": "聯電",
+   "close": 83.4,
+   "close_raw": 83.4,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.489,
+   "p_up_20": 0.507,
+   "p_exc_10": 0.465,
+   "p_exc_20": 0.487,
+   "interval_10": {
+    "lo": 68.83,
+    "hi": 97.97
+   },
+   "interval_20": {
+    "lo": 62.8,
+    "hi": 104.0
+   },
+   "downside_risk_10": -0.224,
+   "downside_risk_20": -0.317,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.489,
+   "oos_n": 842,
+   "max_drawdown": -0.542,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2308",
+   "name": "台達電",
+   "close": 955.0,
+   "close_raw": 955.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.487,
+   "p_up_20": 0.501,
+   "p_exc_10": 0.467,
+   "p_exc_20": 0.493,
+   "interval_10": {
+    "lo": 752.25,
+    "hi": 1157.75
+   },
+   "interval_20": {
+    "lo": 668.28,
+    "hi": 1241.72
+   },
+   "downside_risk_10": -0.273,
+   "downside_risk_20": -0.386,
+   "trend": "未提供",
+   "bull_signals": [
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.399,
+   "oos_n": 842,
+   "max_drawdown": -0.641,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2317",
+   "name": "鴻海",
+   "close": 206.0,
+   "close_raw": 206.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.502,
+   "p_up_20": 0.533,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.467,
+   "interval_10": {
+    "lo": 181.39,
+    "hi": 230.61
+   },
+   "interval_20": {
+    "lo": 171.19,
+    "hi": 240.81
+   },
+   "downside_risk_10": -0.154,
+   "downside_risk_20": -0.217,
+   "trend": "未提供",
+   "bull_signals": [
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.422,
+   "oos_n": 841,
+   "max_drawdown": -0.313,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2327",
+   "name": "國巨",
+   "close": 331.0,
+   "close_raw": 331.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.487,
+   "p_up_20": 0.502,
+   "p_exc_10": 0.465,
+   "p_exc_20": 0.491,
+   "interval_10": {
+    "lo": 258.81,
+    "hi": 403.19
+   },
+   "interval_20": {
+    "lo": 228.91,
+    "hi": 433.09
+   },
+   "downside_risk_10": -0.28,
+   "downside_risk_20": -0.396,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.515,
+   "oos_n": 835,
+   "max_drawdown": -0.74,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2330",
+   "name": "台積電",
+   "close": 2010.0,
+   "close_raw": 2010.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.501,
+   "p_up_20": 0.527,
+   "p_exc_10": 0.46,
+   "p_exc_20": 0.472,
+   "interval_10": {
+    "lo": 1802.26,
+    "hi": 2217.74
+   },
+   "interval_20": {
+    "lo": 1716.22,
+    "hi": 2303.78
+   },
+   "downside_risk_10": -0.133,
+   "downside_risk_20": -0.188,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.454,
+   "oos_n": 842,
+   "max_drawdown": -0.226,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2357",
+   "name": "華碩",
+   "close": 750.0,
+   "close_raw": 750.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.497,
+   "p_up_20": 0.525,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.468,
+   "interval_10": {
+    "lo": 670.52,
+    "hi": 829.48
+   },
+   "interval_20": {
+    "lo": 637.6,
+    "hi": 862.4
+   },
+   "downside_risk_10": -0.136,
+   "downside_risk_20": -0.193,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.501,
+   "oos_n": 842,
+   "max_drawdown": -0.268,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2379",
+   "name": "瑞昱",
+   "close": 643.0,
+   "close_raw": 643.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.498,
+   "p_up_20": 0.525,
+   "p_exc_10": 0.461,
+   "p_exc_20": 0.474,
+   "interval_10": {
+    "lo": 574.15,
+    "hi": 711.85
+   },
+   "interval_20": {
+    "lo": 545.63,
+    "hi": 740.37
+   },
+   "downside_risk_10": -0.138,
+   "downside_risk_20": -0.195,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.536,
+   "oos_n": 842,
+   "max_drawdown": -0.26,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2382",
+   "name": "廣達",
+   "close": 261.5,
+   "close_raw": 261.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.503,
+   "p_up_20": 0.531,
+   "p_exc_10": 0.46,
+   "p_exc_20": 0.472,
+   "interval_10": {
+    "lo": 233.59,
+    "hi": 289.41
+   },
+   "interval_20": {
+    "lo": 222.03,
+    "hi": 300.97
+   },
+   "downside_risk_10": -0.137,
+   "downside_risk_20": -0.194,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.481,
+   "oos_n": 842,
+   "max_drawdown": -0.37,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2395",
+   "name": "研華",
+   "close": 649.0,
+   "close_raw": 649.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.502,
+   "p_up_20": 0.534,
+   "p_exc_10": 0.46,
+   "p_exc_20": 0.471,
+   "interval_10": {
+    "lo": 560.55,
+    "hi": 737.45
+   },
+   "interval_20": {
+    "lo": 523.91,
+    "hi": 774.09
+   },
+   "downside_risk_10": -0.175,
+   "downside_risk_20": -0.248,
+   "trend": "未提供",
+   "bull_signals": [
+    "股價站上20日均線",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.517,
+   "oos_n": 842,
+   "max_drawdown": -0.297,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2408",
+   "name": "南亞科",
+   "close": 303.0,
+   "close_raw": 303.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.495,
+   "p_up_20": 0.512,
+   "p_exc_10": 0.467,
+   "p_exc_20": 0.501,
+   "interval_10": {
+    "lo": 235.78,
+    "hi": 370.22
+   },
+   "interval_20": {
+    "lo": 207.94,
+    "hi": 398.06
+   },
+   "downside_risk_10": -0.285,
+   "downside_risk_20": -0.403,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.452,
+   "oos_n": 842,
+   "max_drawdown": -0.513,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2412",
+   "name": "中華電",
+   "close": 168.5,
+   "close_raw": 168.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.504,
+   "p_up_20": 0.527,
+   "p_exc_10": 0.461,
+   "p_exc_20": 0.471,
+   "interval_10": {
+    "lo": 161.11,
+    "hi": 175.89
+   },
+   "interval_20": {
+    "lo": 158.04,
+    "hi": 178.96
+   },
+   "downside_risk_10": -0.056,
+   "downside_risk_20": -0.08,
+   "trend": "未提供",
+   "bull_signals": [
+    "20日均線向上穿越60日均線（中期趨勢向上）",
+    "股價站上20日均線",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.537,
+   "oos_n": 842,
+   "max_drawdown": -0.057,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2454",
+   "name": "聯發科",
+   "close": 3485.0,
+   "close_raw": 3485.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.499,
+   "p_up_20": 0.527,
+   "p_exc_10": 0.464,
+   "p_exc_20": 0.483,
+   "interval_10": {
+    "lo": 2795.49,
+    "hi": 4174.51
+   },
+   "interval_20": {
+    "lo": 2509.88,
+    "hi": 4460.12
+   },
+   "downside_risk_10": -0.254,
+   "downside_risk_20": -0.36,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.564,
+   "oos_n": 842,
+   "max_drawdown": -0.366,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2474",
+   "name": "可成",
+   "close": 200.5,
+   "close_raw": 200.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.514,
+   "p_up_20": 0.544,
+   "p_exc_10": 0.461,
+   "p_exc_20": 0.468,
+   "interval_10": {
+    "lo": 187.89,
+    "hi": 213.11
+   },
+   "interval_20": {
+    "lo": 182.66,
+    "hi": 218.34
+   },
+   "downside_risk_10": -0.081,
+   "downside_risk_20": -0.114,
+   "trend": "未提供",
+   "bull_signals": [
+    "股價站上20日均線",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.539,
+   "oos_n": 842,
+   "max_drawdown": -0.281,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2603",
+   "name": "長榮",
+   "close": 251.5,
+   "close_raw": 251.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.502,
+   "p_up_20": 0.533,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.47,
+   "interval_10": {
+    "lo": 223.92,
+    "hi": 279.08
+   },
+   "interval_20": {
+    "lo": 212.5,
+    "hi": 290.5
+   },
+   "downside_risk_10": -0.141,
+   "downside_risk_20": -0.199,
+   "trend": "未提供",
+   "bull_signals": [
+    "20日均線向上穿越60日均線（中期趨勢向上）",
+    "外資近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "股價跌破20日均線"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.589,
+   "oos_n": 842,
+   "max_drawdown": -0.177,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2609",
+   "name": "陽明",
+   "close": 55.2,
+   "close_raw": 55.2,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.504,
+   "p_up_20": 0.532,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.468,
+   "interval_10": {
+    "lo": 49.97,
+    "hi": 60.43
+   },
+   "interval_20": {
+    "lo": 47.81,
+    "hi": 62.59
+   },
+   "downside_risk_10": -0.122,
+   "downside_risk_20": -0.172,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.597,
+   "oos_n": 842,
+   "max_drawdown": -0.272,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2615",
+   "name": "萬海",
+   "close": 98.7,
+   "close_raw": 98.7,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.5,
+   "p_up_20": 0.527,
+   "p_exc_10": 0.462,
+   "p_exc_20": 0.477,
+   "interval_10": {
+    "lo": 86.5,
+    "hi": 110.9
+   },
+   "interval_20": {
+    "lo": 81.45,
+    "hi": 115.95
+   },
+   "downside_risk_10": -0.159,
+   "downside_risk_20": -0.225,
+   "trend": "未提供",
+   "bull_signals": [
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.551,
+   "oos_n": 842,
+   "max_drawdown": -0.249,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2801",
+   "name": "彰銀",
+   "close": 25.0,
+   "close_raw": 25.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.503,
+   "p_up_20": 0.529,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.467,
+   "interval_10": {
+    "lo": 22.94,
+    "hi": 27.06
+   },
+   "interval_20": {
+    "lo": 22.08,
+    "hi": 27.92
+   },
+   "downside_risk_10": -0.106,
+   "downside_risk_20": -0.15,
+   "trend": "未提供",
+   "bull_signals": [
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.512,
+   "oos_n": 842,
+   "max_drawdown": -0.19,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2834",
+   "name": "臺企銀",
+   "close": 15.85,
+   "close_raw": 15.85,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.511,
+   "p_up_20": 0.537,
+   "p_exc_10": 0.457,
+   "p_exc_20": 0.463,
+   "interval_10": {
+    "lo": 14.96,
+    "hi": 16.74
+   },
+   "interval_20": {
+    "lo": 14.6,
+    "hi": 17.1
+   },
+   "downside_risk_10": -0.072,
+   "downside_risk_20": -0.102,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.479,
+   "oos_n": 842,
+   "max_drawdown": -0.155,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2880",
+   "name": "華南金",
+   "close": 40.55,
+   "close_raw": 40.55,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.487,
+   "p_up_20": 0.518,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.461,
+   "interval_10": {
+    "lo": 35.8,
+    "hi": 45.3
+   },
+   "interval_20": {
+    "lo": 33.83,
+    "hi": 47.27
+   },
+   "downside_risk_10": -0.151,
+   "downside_risk_20": -0.213,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.561,
+   "oos_n": 842,
+   "max_drawdown": -0.223,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2881",
+   "name": "富邦金",
+   "close": 118.5,
+   "close_raw": 118.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.494,
+   "p_up_20": 0.515,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.465,
+   "interval_10": {
+    "lo": 104.48,
+    "hi": 132.52
+   },
+   "interval_20": {
+    "lo": 98.67,
+    "hi": 138.33
+   },
+   "downside_risk_10": -0.152,
+   "downside_risk_20": -0.215,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "RSI低於30（短線超賣）"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "月營收年增率為負",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.539,
+   "oos_n": 842,
+   "max_drawdown": -0.269,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2882",
+   "name": "國泰金",
+   "close": 93.1,
+   "close_raw": 93.1,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.497,
+   "p_up_20": 0.521,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.467,
+   "interval_10": {
+    "lo": 82.89,
+    "hi": 103.31
+   },
+   "interval_20": {
+    "lo": 78.66,
+    "hi": 107.54
+   },
+   "downside_risk_10": -0.141,
+   "downside_risk_20": -0.199,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "月營收年增率為負",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.55,
+   "oos_n": 842,
+   "max_drawdown": -0.201,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2883",
+   "name": "開發金",
+   "close": 28.2,
+   "close_raw": 28.2,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.49,
+   "p_up_20": 0.513,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.462,
+   "interval_10": {
+    "lo": 25.04,
+    "hi": 31.36
+   },
+   "interval_20": {
+    "lo": 23.73,
+    "hi": 32.67
+   },
+   "downside_risk_10": -0.144,
+   "downside_risk_20": -0.204,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "月營收年增率為負",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.531,
+   "oos_n": 842,
+   "max_drawdown": -0.303,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2884",
+   "name": "E.SUN玉山金",
+   "close": 39.1,
+   "close_raw": 39.1,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.493,
+   "p_up_20": 0.52,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.461,
+   "interval_10": {
+    "lo": 35.36,
+    "hi": 42.84
+   },
+   "interval_20": {
+    "lo": 33.82,
+    "hi": 44.38
+   },
+   "downside_risk_10": -0.123,
+   "downside_risk_20": -0.174,
+   "trend": "未提供",
+   "bull_signals": [
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "月營收年增率為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.532,
+   "oos_n": 841,
+   "max_drawdown": -0.229,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2885",
+   "name": "元大金",
+   "close": 59.4,
+   "close_raw": 59.4,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.496,
+   "p_up_20": 0.524,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.464,
+   "interval_10": {
+    "lo": 53.19,
+    "hi": 65.61
+   },
+   "interval_20": {
+    "lo": 50.62,
+    "hi": 68.18
+   },
+   "downside_risk_10": -0.134,
+   "downside_risk_20": -0.19,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.6,
+   "oos_n": 842,
+   "max_drawdown": -0.204,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2886",
+   "name": "兆豐金",
+   "close": 46.75,
+   "close_raw": 46.75,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.499,
+   "p_up_20": 0.526,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.459,
+   "interval_10": {
+    "lo": 42.04,
+    "hi": 51.46
+   },
+   "interval_20": {
+    "lo": 40.09,
+    "hi": 53.41
+   },
+   "downside_risk_10": -0.129,
+   "downside_risk_20": -0.183,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "月營收年增率為負",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.559,
+   "oos_n": 842,
+   "max_drawdown": -0.179,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2891",
+   "name": "中信金",
+   "close": 57.0,
+   "close_raw": 57.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.493,
+   "p_up_20": 0.515,
+   "p_exc_10": 0.46,
+   "p_exc_20": 0.47,
+   "interval_10": {
+    "lo": 50.53,
+    "hi": 63.47
+   },
+   "interval_20": {
+    "lo": 47.85,
+    "hi": 66.15
+   },
+   "downside_risk_10": -0.146,
+   "downside_risk_20": -0.206,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "RSI低於30（短線超賣）"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "月營收年增率為負",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.584,
+   "oos_n": 842,
+   "max_drawdown": -0.276,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2892",
+   "name": "第一金",
+   "close": 35.7,
+   "close_raw": 35.7,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.5,
+   "p_up_20": 0.527,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.464,
+   "interval_10": {
+    "lo": 32.26,
+    "hi": 39.14
+   },
+   "interval_20": {
+    "lo": 30.84,
+    "hi": 40.56
+   },
+   "downside_risk_10": -0.124,
+   "downside_risk_20": -0.175,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "月營收年增率為負",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.502,
+   "oos_n": 842,
+   "max_drawdown": -0.214,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "2912",
+   "name": "統一超",
+   "close": 203.5,
+   "close_raw": 203.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.509,
+   "p_up_20": 0.535,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.467,
+   "interval_10": {
+    "lo": 193.6,
+    "hi": 213.4
+   },
+   "interval_20": {
+    "lo": 189.5,
+    "hi": 217.5
+   },
+   "downside_risk_10": -0.063,
+   "downside_risk_20": -0.088,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.43,
+   "oos_n": 842,
+   "max_drawdown": -0.158,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "3008",
+   "name": "大立光",
+   "close": 3895.0,
+   "close_raw": 3895.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.488,
+   "p_up_20": 0.504,
+   "p_exc_10": 0.465,
+   "p_exc_20": 0.488,
+   "interval_10": {
+    "lo": 3017.09,
+    "hi": 4772.91
+   },
+   "interval_20": {
+    "lo": 2653.45,
+    "hi": 5136.55
+   },
+   "downside_risk_10": -0.29,
+   "downside_risk_20": -0.41,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "月營收年增率為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.515,
+   "oos_n": 842,
+   "max_drawdown": -0.536,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "3034",
+   "name": "聯詠",
+   "close": 429.5,
+   "close_raw": 429.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.497,
+   "p_up_20": 0.518,
+   "p_exc_10": 0.461,
+   "p_exc_20": 0.474,
+   "interval_10": {
+    "lo": 388.24,
+    "hi": 470.76
+   },
+   "interval_20": {
+    "lo": 371.15,
+    "hi": 487.85
+   },
+   "downside_risk_10": -0.123,
+   "downside_risk_20": -0.175,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.53,
+   "oos_n": 842,
+   "max_drawdown": -0.305,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "3037",
+   "name": "欣興",
+   "close": 604.0,
+   "close_raw": 604.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.484,
+   "p_up_20": 0.494,
+   "p_exc_10": 0.466,
+   "p_exc_20": 0.495,
+   "interval_10": {
+    "lo": 456.48,
+    "hi": 751.52
+   },
+   "interval_20": {
+    "lo": 395.37,
+    "hi": 812.63
+   },
+   "downside_risk_10": -0.314,
+   "downside_risk_20": -0.444,
+   "trend": "未提供",
+   "bull_signals": [
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.454,
+   "oos_n": 842,
+   "max_drawdown": -0.595,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "3045",
+   "name": "台灣大",
+   "close": 128.0,
+   "close_raw": 128.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.499,
+   "p_up_20": 0.525,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.462,
+   "interval_10": {
+    "lo": 120.6,
+    "hi": 135.4
+   },
+   "interval_20": {
+    "lo": 117.53,
+    "hi": 138.47
+   },
+   "downside_risk_10": -0.074,
+   "downside_risk_20": -0.105,
+   "trend": "未提供",
+   "bull_signals": [
+    "股價站上20日均線",
+    "外資近20日買超",
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.548,
+   "oos_n": 842,
+   "max_drawdown": -0.104,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "3711",
+   "name": "日月光投控",
+   "close": 490.0,
+   "close_raw": 490.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.495,
+   "p_up_20": 0.518,
+   "p_exc_10": 0.463,
+   "p_exc_20": 0.481,
+   "interval_10": {
+    "lo": 393.09,
+    "hi": 586.91
+   },
+   "interval_20": {
+    "lo": 352.94,
+    "hi": 627.06
+   },
+   "downside_risk_10": -0.254,
+   "downside_risk_20": -0.359,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.536,
+   "oos_n": 842,
+   "max_drawdown": -0.4,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "4938",
+   "name": "和碩",
+   "close": 80.1,
+   "close_raw": 80.1,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.501,
+   "p_up_20": 0.525,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.469,
+   "interval_10": {
+    "lo": 70.49,
+    "hi": 89.71
+   },
+   "interval_20": {
+    "lo": 66.51,
+    "hi": 93.69
+   },
+   "downside_risk_10": -0.154,
+   "downside_risk_20": -0.218,
+   "trend": "未提供",
+   "bull_signals": [
+    "投信近20日買超",
+    "月營收年增率為正",
+    "MACD動能為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "外資近20日賣超"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.48,
+   "oos_n": 842,
+   "max_drawdown": -0.277,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "5880",
+   "name": "合庫金",
+   "close": 25.45,
+   "close_raw": 25.45,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.5,
+   "p_up_20": 0.53,
+   "p_exc_10": 0.456,
+   "p_exc_20": 0.455,
+   "interval_10": {
+    "lo": 23.71,
+    "hi": 27.19
+   },
+   "interval_20": {
+    "lo": 23.0,
+    "hi": 27.9
+   },
+   "downside_risk_10": -0.088,
+   "downside_risk_20": -0.124,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "月營收年增率為負",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.495,
+   "oos_n": 842,
+   "max_drawdown": -0.124,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "6446",
+   "name": "藥華藥",
+   "close": 1285.0,
+   "close_raw": 1285.0,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.506,
+   "p_up_20": 0.536,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.47,
+   "interval_10": {
+    "lo": 1089.22,
+    "hi": 1480.78
+   },
+   "interval_20": {
+    "lo": 1008.13,
+    "hi": 1561.87
+   },
+   "downside_risk_10": -0.196,
+   "downside_risk_20": -0.277,
+   "trend": "未提供",
+   "bull_signals": [
+    "20日均線向上穿越60日均線（中期趨勢向上）",
+    "股價站上20日均線",
+    "外資近20日買超",
+    "投信近20日買超",
+    "月營收年增率為正"
+   ],
+   "bear_signals": [],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.494,
+   "oos_n": 842,
+   "max_drawdown": -0.322,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "6505",
+   "name": "台塑化",
+   "close": 77.5,
+   "close_raw": 77.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.497,
+   "p_up_20": 0.515,
+   "p_exc_10": 0.464,
+   "p_exc_20": 0.481,
+   "interval_10": {
+    "lo": 63.77,
+    "hi": 91.23
+   },
+   "interval_20": {
+    "lo": 58.09,
+    "hi": 96.91
+   },
+   "downside_risk_10": -0.228,
+   "downside_risk_20": -0.322,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "投信近20日買超",
+    "月營收年增率為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "MACD動能為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.43,
+   "oos_n": 842,
+   "max_drawdown": -0.367,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "8454",
+   "name": "富邦媒",
+   "close": 196.5,
+   "close_raw": 196.5,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.502,
+   "p_up_20": 0.529,
+   "p_exc_10": 0.459,
+   "p_exc_20": 0.467,
+   "interval_10": {
+    "lo": 173.13,
+    "hi": 219.87
+   },
+   "interval_20": {
+    "lo": 163.45,
+    "hi": 229.55
+   },
+   "downside_risk_10": -0.153,
+   "downside_risk_20": -0.216,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "投信近20日買超",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "月營收年增率為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.445,
+   "oos_n": 842,
+   "max_drawdown": -0.559,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "9904",
+   "name": "寶成",
+   "close": 24.35,
+   "close_raw": 24.35,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.505,
+   "p_up_20": 0.533,
+   "p_exc_10": 0.458,
+   "p_exc_20": 0.463,
+   "interval_10": {
+    "lo": 22.78,
+    "hi": 25.92
+   },
+   "interval_20": {
+    "lo": 22.13,
+    "hi": 26.57
+   },
+   "downside_risk_10": -0.083,
+   "downside_risk_20": -0.117,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "月營收年增率為正",
+    "近20日跑贏加權指數"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "MACD動能為負"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.498,
+   "oos_n": 842,
+   "max_drawdown": -0.232,
+   "adjusted_price": true,
+   "price_warning": null
+  },
+  {
+   "symbol": "9910",
+   "name": "豐泰",
+   "close": 54.7,
+   "close_raw": 54.7,
+   "price_date": "2026-12-11",
+   "p_up_10": 0.497,
+   "p_up_20": 0.519,
+   "p_exc_10": 0.461,
+   "p_exc_20": 0.47,
+   "interval_10": {
+    "lo": 49.14,
+    "hi": 60.26
+   },
+   "interval_20": {
+    "lo": 46.83,
+    "hi": 62.57
+   },
+   "downside_risk_10": -0.131,
+   "downside_risk_20": -0.185,
+   "trend": "未提供",
+   "bull_signals": [
+    "外資近20日買超",
+    "投信近20日買超",
+    "MACD動能為正"
+   ],
+   "bear_signals": [
+    "20日均線向下跌破60日均線（中期趨勢向下）",
+    "股價跌破20日均線",
+    "月營收年增率為負",
+    "近20日落後加權指數"
+   ],
+   "invalidation": "若收盤跌破60日均線，或10日上漲機率估計值跌破0.4，本次趨勢判斷失效。",
+   "hit_rate_10": 0.405,
+   "oos_n": 842,
+   "max_drawdown": -0.567,
+   "adjusted_price": true,
+   "price_warning": null
+  }
+ ]
+}
